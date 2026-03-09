@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+/* Custom variables based on design rules */
+@theme {
+  --color-primary: #FBBF24;
+  --color-secondary: #22D3EE;
+  --color-accent: #22C55E;
+  
+  --color-dark-main: #020617;
+  --color-dark-grad-to: #0B1120;
+  
+  --color-text-dark: #F9FAFB;
+  --color-text-main: #0F172A;
+  --color-text-sec: #64748B;
+  
+  --color-light-bg: #F8FAFC;
+  --color-card-bg: #FFFFFF;
+  
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply font-sans bg-dark-main text-text-dark antialiased;
+  }
+}
