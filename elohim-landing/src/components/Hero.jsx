@@ -2,7 +2,7 @@ import { useState, useRef, useEffect } from 'react';
 import { CheckCircle2, ShieldCheck, ArrowRight, ChevronDown, Search } from 'lucide-react';
 
 const countriesData = [
-    { code: 'PE', prefix: '+51', name: 'Perú', flag: '🇵🇪', cities: ['Lima', 'Cusco', 'Arequipa', 'Trujillo', 'Chiclayo', 'Piura', 'Huancayo', 'Tacna', 'Iquitos', 'Juliaca'] },
+    { code: 'PE', prefix: '+51', name: 'Perú', flag: '🇵🇪', cities: ['Cuzco', 'Lima', 'Arequipa', 'Trujillo', 'Chiclayo', 'Piura', 'Huancayo', 'Tacna', 'Iquitos', 'Juliaca'] },
     { code: 'CL', prefix: '+56', name: 'Chile', flag: '🇨🇱', cities: ['Santiago', 'Valparaíso', 'Concepción', 'La Serena', 'Antofagasta', 'Temuco'] },
     { code: 'CO', prefix: '+57', name: 'Colombia', flag: '🇨🇴', cities: ['Bogotá', 'Medellín', 'Cali', 'Barranquilla', 'Cartagena', 'Cúcuta', 'Bucaramanga'] },
     { code: 'MX', prefix: '+52', name: 'México', flag: '🇲🇽', cities: ['Ciudad de México', 'Guadalajara', 'Monterrey', 'Puebla', 'Cancún', 'Mérida', 'Tijuana'] },
@@ -28,7 +28,7 @@ export default function Hero() {
     const [countrySearch, setCountrySearch] = useState('');
 
     const [isCityOpen, setIsCityOpen] = useState(false);
-    const [citySearch, setCitySearch] = useState('');
+    const [citySearch, setCitySearch] = useState('Cuzco');
 
     const countryRef = useRef(null);
     const cityRef = useRef(null);
