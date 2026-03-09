@@ -13,7 +13,7 @@ import Footer from './components/Footer';
 
 function App() {
   return (
-    <div className="min-h-screen bg-[#020617] text-[#F9FAFB] font-sans selection:bg-[#22D3EE]/30 selection:text-white">
+    <div className="min-h-screen bg-[#020617] text-[#F9FAFB] font-sans selection:bg-primary/30 selection:text-white">
       <Header />
       <main>
         <Hero />

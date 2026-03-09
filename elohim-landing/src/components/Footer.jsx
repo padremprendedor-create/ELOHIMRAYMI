@@ -8,8 +8,8 @@ export default function Footer() {
 
                     <div className="col-span-1 lg:col-span-2">
                         <div className="flex items-center gap-3 mb-6">
-                            <div className="w-10 h-10 rounded-full bg-[#1e293b] border border-[#22D3EE]/30 flex items-center justify-center overflow-hidden">
-                                <span className="text-xl">🦁</span>
+                            <div className="w-10 h-10 rounded-full bg-white flex items-center justify-center overflow-hidden">
+                                <img src="/logo-elohim.jpeg" alt="Logo Elohim Raymi" className="w-full h-full object-cover" />
                             </div>
                             <div className="flex flex-col">
                                 <span className="text-[#FBBF24] font-bold text-xl leading-none tracking-wide">INVICTUS</span>
@@ -28,13 +28,13 @@ export default function Footer() {
                         <h3 className="text-white font-semibold mb-6">Contacto</h3>
                         <ul className="space-y-4">
                             <li>
-                                <a href="mailto:inversiones@invictus.com" className="flex items-center gap-3 text-gray-400 hover:text-[#22D3EE] transition-colors">
+                                <a href="mailto:inversiones@invictus.com" className="flex items-center gap-3 text-gray-400 hover:text-primary transition-colors">
                                     <Mail size={18} />
                                     <span>inversiones@invictus.com</span>
                                 </a>
                             </li>
                             <li>
-                                <a href="tel:+51999999999" className="flex items-center gap-3 text-gray-400 hover:text-[#22D3EE] transition-colors">
+                                <a href="tel:+51999999999" className="flex items-center gap-3 text-gray-400 hover:text-primary transition-colors">
                                     <Phone size={18} />
                                     <span>+51 999 999 999</span>
                                 </a>

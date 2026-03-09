@@ -4,7 +4,7 @@ export default function Problem() {
     return (
         <section id="problema" className="relative py-24 lg:py-32 bg-[#020617] overflow-hidden">
             {/* Background with desaturated image */}
-            <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1587595431973-160d0d94add1?q=80&w=2676&auto=format&fit=crop')] bg-cover bg-center bg-no-repeat opacity-5 mix-blend-luminosity"></div>
+            <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1587595431973-160d0d94add1?q=80&w=2676&auto=format&fit=crop')] bg-cover bg-center bg-no-repeat opacity-20 mix-blend-luminosity"></div>
 
             <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
                 <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white mb-10 uppercase tracking-tight">

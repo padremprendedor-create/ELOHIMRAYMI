@@ -34,9 +34,8 @@ export default function Header() {
                 <div className="flex justify-between items-center">
                     {/* Logo */}
                     <div className="flex items-center gap-3">
-                        <div className="w-10 h-10 rounded-full bg-[#1e293b] border border-[#22D3EE]/30 flex items-center justify-center overflow-hidden">
-                            {/* Placeholder Logo León */}
-                            <span className="text-xl">🦁</span>
+                        <div className="w-10 h-10 rounded-full bg-white flex items-center justify-center overflow-hidden">
+                            <img src="/logo-elohim.jpeg" alt="Logo Elohim Raymi" className="w-full h-full object-cover" />
                         </div>
                         <div className="flex flex-col">
                             <span className="text-[#FBBF24] font-bold text-xl leading-none tracking-wide">INVICTUS</span>
@@ -51,7 +50,7 @@ export default function Header() {
                                 <li key={link.name}>
                                     <a
                                         href={link.href}
-                                        className="text-sm font-medium text-gray-300 hover:text-[#22D3EE] transition-colors"
+                                        className="text-sm font-medium text-gray-300 hover:text-primary transition-colors"
                                     >
                                         {link.name}
                                     </a>
@@ -60,7 +59,7 @@ export default function Header() {
                         </ul>
                         <a
                             href="#formulario-registro"
-                            className="ml-4 bg-[#FBBF24] hover:bg-[#F59E0B] text-[#020617] text-sm font-bold py-2.5 px-5 rounded-full transition-all duration-300 shadow-[0_0_15px_rgba(34,211,238,0.3)] hover:shadow-[0_0_20px_rgba(34,211,238,0.5)] flex items-center gap-2"
+                            className="ml-4 bg-[#FBBF24] hover:bg-[#F59E0B] text-[#020617] text-sm font-bold py-2.5 px-5 rounded-full transition-all duration-300 shadow-[0_0_15px_rgba(251,191,36,0.2)] hover:shadow-[0_0_20px_rgba(251,191,36,0.4)] flex items-center gap-2"
                         >
                             QUIERO LA PRESENTACIÓN
                         </a>
